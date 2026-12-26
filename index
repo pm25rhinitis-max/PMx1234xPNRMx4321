@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<title>ใบส่งปรึกษาโภชนาการเด็ก</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#23261d;--inv:#fff;--soft:#5d6253;--line:#dfe4d3;--tint:#fffbe6;--yel:#fff2ad;--grn:#d5efd8;--grnm:#a8d8ae;--grnd:#2d6a3b;--on:#23261d;--act:#2d6a3b;--onact:#fff;--bad:#b3122a;--ok:#2d6a3b}
+@media(prefers-color-scheme:dark){:root{--bg:#141913;--ink:#eef3ea;--inv:#141913;--soft:#aab5a2;--line:#33402f;--tint:#22261a;--yel:#3f3a1c;--grn:#24402a;--grnm:#3f6e48;--grnd:#9fd8a8;--on:#f6f1d8;--act:#9fd8a8;--onact:#10230f;--bad:#ff9aa5;--ok:#9fd8a8}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding:16px 0 96px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Sukhumvit Set","Noto Sans Thai","Noto Sans Thai UI","Leelawadee UI",Thonburi,Loma,Tahoma,sans-serif;padding-bottom:92px;overflow-x:clip}
+h1{font-size:clamp(28px,7.6vw,42px);line-height:1.25;margin:0;font-weight:700}
+h2{font-size:21px;line-height:1.35;margin:0;font-weight:700}
+p{margin:0}small{font-size:14px;color:var(--soft)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+[hidden]{display:none!important}
+.top{background:var(--yel);color:var(--on);padding:24px max(16px,calc((100vw - 1120px)/2)) 20px}
+.top p{max-width:62ch;margin-top:8px}.top ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:6px;max-width:70ch}
+.top li{padding-left:14px;border-left:4px solid var(--grnd)}
+.wrap{max-width:1152px;margin:0 auto;padding:0 16px;display:grid;gap:0 48px;grid-template-columns:minmax(0,1fr)}
+.sec{padding:26px 0 28px;border-bottom:2px solid var(--grnm)}
+.sec>header{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;margin-bottom:16px}
+.sec>header i{font-style:normal;font-weight:700;font-size:19px;width:40px;height:40px;border-radius:50%;background:var(--grn);color:var(--grnd);display:grid;place-items:center}
+.sec>header small{display:block;line-height:1.45}
+.g{display:grid;gap:14px 12px;margin-top:16px}.g:first-child{margin-top:0}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.f{display:block}.f>span,.lg{display:block;font-weight:600;margin-bottom:5px;line-height:1.4}.f>span small,.lg small{font-weight:400}
+input,select,textarea{width:100%;min-height:46px;border:1px solid var(--soft);border-radius:8px;background:var(--bg);padding:9px 12px;font-size:16px}
+textarea{min-height:84px;resize:vertical;line-height:1.5}
+::placeholder{color:var(--soft);opacity:.85}
+input.bad{border:2px solid var(--bad)}
+.warn{color:var(--bad);font-size:15px;line-height:1.5;margin-top:6px}.hint{color:var(--soft);font-size:15px;line-height:1.5;margin-top:6px}
+.b{margin-top:18px}.b:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button,.btn{min-height:44px;border:1px solid var(--soft);border-radius:8px;background:var(--bg);padding:8px 14px;cursor:pointer;line-height:1.35;text-align:left}
+button[aria-pressed=true]{background:var(--grn)!important;color:var(--ink)!important;border-color:var(--grnd)!important;box-shadow:inset 0 0 0 1px var(--grnd);font-weight:700}
+.pick{display:grid;border-top:1px solid var(--line)}.pick button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:11px 12px;min-height:48px;cursor:pointer;line-height:1.4}
+.follow{background:var(--tint);border-radius:8px;padding:16px;margin-top:16px}
+.grow{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:12px;margin-top:18px;background:var(--tint);border-radius:8px;padding:14px 16px}
+.grow b{display:block;font-size:22px;line-height:1.3;font-variant-numeric:tabular-nums}.grow span{font-size:14px;line-height:1.45;display:block}.grow p{grid-column:1/-1;font-size:14px;line-height:1.5}
+.item{border-left:5px solid var(--grnm);padding:2px 0 4px 14px;margin-top:20px}
+.item>div:first-child{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;margin-bottom:8px}
+.x{border:0;background:none;color:var(--bad);min-height:44px;padding:0 4px;cursor:pointer;font-size:15px}
+.hits{border:1px solid var(--soft);border-radius:8px;margin-top:6px;overflow:hidden}.hits button{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:var(--bg);padding:10px 12px;min-height:46px;cursor:pointer}.hits button:last-child{border-bottom:0}
+[data-f]{scroll-margin-top:48px}.hits small{text-align:right;flex:none;max-width:50%}
+.add{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.add .btn{border-style:dashed}
+.signs{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:0 28px}.signs>div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);line-height:1.35}.signs>div>div{display:flex;flex:none}.signs button{width:52px;min-height:44px;border:1px solid var(--soft);background:var(--bg);cursor:pointer;font-weight:600}.signs button:first-child{border-radius:8px 0 0 8px}.signs button:last-child{border-radius:0 8px 8px 0;margin-left:-1px}
+.sub{font-size:17px;margin:24px 0 10px;font-weight:700}
+.pe{border-top:1px solid var(--line);padding:12px 0}.pe>div:first-child{display:grid;gap:8px}
+.pe .seg{display:grid;grid-template-columns:1fr 1fr 1.25fr}.pe .seg button{border:1px solid var(--soft);background:var(--bg);min-height:44px;cursor:pointer;padding:6px 4px;margin-left:-1px}.pe .seg button:first-child{border-radius:8px 0 0 8px;margin-left:0}.pe .seg button:last-child{border-radius:0 8px 8px 0}
+.pe .chips{margin-top:10px}.pe b{font-weight:600}
+@media(min-width:560px){.pe>div:first-child{grid-template-columns:minmax(0,1fr) 300px;align-items:center}}
+.paste{background:var(--tint);border-radius:8px;padding:14px 16px;margin-top:16px}.paste textarea{min-height:70px}
+.labs{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px;margin-top:16px}.labs .f>span{font-size:15px;margin-bottom:3px}
+.out .ob{border-top:1px solid var(--line);padding:12px 0}.ob>div{display:flex;justify-content:space-between;align-items:center;gap:8px}.ob h3{margin:0;font-size:16px;font-weight:700}
+.ob button{border:0;background:none;color:var(--act);min-height:44px;cursor:pointer;font-weight:600;padding:0 4px;flex:none}
+.ob pre{margin:0;font:inherit;font-size:15px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.go{background:var(--act)!important;color:var(--onact);border-color:transparent!important;font-weight:600;text-align:center!important}
+.go:disabled{background:var(--line)!important;color:var(--soft);cursor:not-allowed}
+.miss{margin:8px 0 0;padding:0;list-style:none}.miss button{border:0;background:none;color:var(--act);text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:0;cursor:pointer;text-align:left}
+#bar{position:fixed;inset:auto 0 0 0;z-index:5;background:var(--grn);color:var(--ink);border-top:2px solid var(--grnm);padding:10px max(16px,calc((100vw - 1120px)/2)) calc(10px + env(safe-area-inset-bottom));display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center}
+#bar p{line-height:1.4;font-size:15px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#bar button{background:var(--grnd);color:var(--onact);border:0;border-radius:8px;min-height:48px;padding:8px 18px;font-weight:700;cursor:pointer}
+#idle{position:fixed;inset:auto 16px 92px;z-index:6;background:var(--bg);border:3px solid var(--bad);border-radius:8px;padding:14px 16px;max-width:460px;margin:auto}
+footer{padding:22px 0;font-size:14px;color:var(--soft);line-height:1.6}footer p+p{margin-top:8px}
+@media(min-width:1000px){.wrap{grid-template-columns:minmax(0,1fr) 420px}.out{position:sticky;top:0;align-self:start;max-height:calc(100vh - 80px);overflow:auto;border-bottom:0;padding-left:28px;border-left:2px solid var(--grnm)}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style></head><body>
+<div class="top"><h1>ใบส่งปรึกษาโภชนาการเด็ก</h1>
+<p>กรอกข้อมูล ไม่ต้องคำนวณเอง แล้วคัดลอกได้</p>
+<ul><li><b>ห้ามใส่ชื่อ HN หรือ AN ในหน้านี้</b> (กรอกเฉพาะ medical information)</li><li><b>เคสด่วนให้โทรหา fellow ก่อน</b> ไม่ต้องรอกรอกครบ</li></ul></div>
+<form class="wrap" autocomplete="off" onsubmit="return false"><div id="form"></div>
+<section class="sec out" id="s-out" aria-label="ข้อความสำหรับคัดลอก"></section></form>
+<div id="bar"><p id="stat" aria-live="polite"></p><button type="button" id="next"></button></div>
+<div id="idle" role="alertdialog" aria-label="แจ้งเตือนล้างข้อมูล" hidden><p>ไม่มีการใช้งานนาน 14 นาที ข้อมูลจะถูกล้างใน 1 นาที</p><button type="button" class="btn" id="stay" style="margin-top:8px">ยังใช้อยู่</button></div>
+<script>
+'use strict';
+/*CORE*/
+const D={"wfl":{"b":[[2.441,2.6077,2.7755,2.948,3.1308,3.3278,3.5376,3.762,4.006,4.2693,4.5467,4.8338,5.1259,5.418,5.7074,5.9907,6.2632,6.5251,6.7786,7.0255,7.2666,7.5034,7.737,7.9674,8.1955,8.4227,8.648,8.8697,9.0865,9.2974,9.5032,9.7033,9.8963,10.0827,10.2649,10.4475,10.6352,10.8321,11.0415,11.2651,11.5007,11.7444,11.9916,12.2382,12.4815,12.7209,12.9569,13.191,13.4239,13.6572,13.8928,14.1325,14.3782,14.6316,14.8934,15.1637,15.4419,15.7276,16.0206,16.3204,16.6268,16.9401,17.2607,17.5885,17.9242,18.2689],[0.09182,0.09124,0.09065,0.09007,0.08948,0.0889,0.08831,0.08771,0.08711,0.08651,0.08592,0.08535,0.08481,0.0843,0.08383,0.08342,0.08308,0.08279,0.08255,0.08236,0.08223,0.08215,0.08212,0.08214,0.08219,0.08229,0.08241,0.08254,0.08269,0.08283,0.08295,0.08307,0.08314,0.08318,0.08316,0.08308,0.08293,0.08273,0.08246,0.08215,0.08181,0.08145,0.08111,0.08082,0.08058,0.08041,0.0803,0.08025,0.08026,0.08034,0.08047,0.08067,0.08092,0.08122,0.08157,0.08198,0.08243,0.08292,0.08343,0.08397,0.08453,0.0851,0.08568,0.08629,0.08691,0.08755]],"g":[[2.4607,2.6306,2.8007,2.9741,3.156,3.3518,3.5636,3.7911,4.0332,4.2875,4.5498,4.8162,5.0837,5.3507,5.6151,5.8742,6.127,6.3738,6.6144,6.8501,7.0812,7.3076,7.5288,7.7448,7.9559,8.163,8.3666,8.5679,8.7661,8.9601,9.149,9.3337,9.5166,9.7015,9.8915,10.0891,10.2965,10.514,10.741,10.9767,11.2198,11.4684,11.7201,11.972,12.2229,12.4723,12.7205,12.9681,13.2158,13.4643,13.7146,13.9676,14.2239,14.4848,14.7519,15.0267,15.3108,15.6046,15.9087,16.2229,16.547,16.8814,17.2269,17.5839,17.9526,18.3324],[0.09029,0.09037,0.09044,0.09052,0.0906,0.09068,0.09076,0.09085,0.09093,0.09102,0.0911,0.09118,0.09125,0.0913,0.09134,0.09136,0.09137,0.09135,0.09131,0.09126,0.09119,0.0911,0.09101,0.0909,0.09079,0.09068,0.09056,0.09043,0.09031,0.09018,0.09005,0.08992,0.08979,0.08965,0.08952,0.0894,0.08928,0.08918,0.0891,0.08903,0.08898,0.08895,0.08895,0.08896,0.089,0.08906,0.08913,0.08923,0.08934,0.08948,0.08963,0.08981,0.09,0.09021,0.09044,0.09069,0.09096,0.09125,0.09155,0.09186,0.09219,0.09254,0.09289,0.09326,0.09363,0.09401]]},"wfh":{"b":[[7.4327,7.6673,7.8986,8.1272,8.3547,8.5808,8.8036,9.0221,9.2347,9.442,9.644,9.8392,10.0274,10.2105,10.3923,10.5781,10.7718,10.9772,11.1966,11.429,11.6707,11.9173,12.1645,12.4089,12.6495,12.8864,13.1209,13.3541,13.587,13.8217,14.06,14.3037,14.5547,14.814,15.0818,15.3576,15.6412,15.932,16.2298,16.5342,16.8454,17.1637,17.4894,17.8226,18.1645,18.5158,18.8759,19.2439,19.6185,19.999,20.3846,20.7741,21.1666,21.5611,21.9568,22.353],[0.08217,0.08212,0.08213,0.08217,0.08226,0.08237,0.0825,0.08264,0.08278,0.08292,0.08303,0.08312,0.08317,0.08317,0.08311,0.08298,0.08279,0.08255,0.08225,0.08191,0.08156,0.08121,0.0809,0.08064,0.08045,0.08032,0.08025,0.08025,0.08031,0.08043,0.0806,0.08083,0.08112,0.08146,0.08185,0.08229,0.08277,0.08328,0.08381,0.08436,0.08493,0.08551,0.08611,0.08673,0.08736,0.088,0.08864,0.08928,0.08991,0.09054,0.09116,0.09177,0.09239,0.093,0.09362,0.09424]],"g":[[7.2402,7.463,7.6806,7.893,8.1012,8.3058,8.5078,8.707,8.9025,9.0928,9.2786,9.4617,9.6456,9.8338,10.0289,10.2332,10.4477,10.6719,10.9051,11.1462,11.3934,11.6444,11.8965,12.1478,12.3976,12.6461,12.8939,13.1415,13.3896,13.6393,13.8914,14.1466,14.4059,14.671,14.9434,15.2246,15.5154,15.8164,16.1276,16.4488,16.78,17.122,17.4755,17.8407,18.2174,18.6043,19.0009,19.406,19.819,20.2385,20.6629,21.0909,21.5213,21.9529,22.3851,22.8173],[0.09113,0.09104,0.09094,0.09083,0.09071,0.09059,0.09047,0.09035,0.09022,0.09009,0.08996,0.08983,0.08969,0.08956,0.08943,0.08932,0.08921,0.08912,0.08905,0.08899,0.08896,0.08895,0.08896,0.08899,0.08904,0.08911,0.0892,0.08931,0.08944,0.08959,0.08975,0.08994,0.09015,0.09037,0.09062,0.09088,0.09116,0.09146,0.09177,0.09209,0.09243,0.09278,0.09315,0.09352,0.0939,0.09428,0.09467,0.09507,0.09546,0.09586,0.09626,0.09666,0.09707,0.09747,0.09788,0.09828]]},"lfa":{"b":[[49.8842,54.7244,58.4249,61.4292,63.886,65.9026,67.6236,69.1645,70.5994,71.9687,73.2812,74.5388,75.7488,76.9186,78.0497,79.1458,80.2113,81.2487,82.2587,83.2418,84.1996,85.1348,86.0477,86.941,87.8161],[1.8931,1.9465,2.0005,2.0444,2.0808,2.1115,2.1403,2.1711,2.2055,2.2433,2.2849,2.3293,2.3762,2.426,2.4773,2.5303,2.5844,2.6406,2.6973,2.7553,2.814,2.8742,2.9342,2.9951,3.0551]],"g":[[49.1477,53.6872,57.0673,59.8029,62.0899,64.0301,65.7311,67.2873,68.7498,70.1435,71.4818,72.771,74.015,75.2176,76.3817,77.5099,78.6055,79.671,80.7079,81.7182,82.7036,83.6654,84.604,85.5202,86.4153],[1.8627,1.9542,2.0362,2.1051,2.1645,2.2174,2.2664,2.3154,2.365,2.4157,2.4676,2.5208,2.575,2.6296,2.6841,2.7392,2.7944,2.849,2.9039,2.9582,3.0129,3.0672,3.1202,3.1737,3.2267]]},"hfa":{"b":[[87.1161,88.8065,90.412,91.9327,93.3753,94.7532,96.0835,97.3749,98.631,99.8515,101.0374,102.1933,103.3273,104.4473,105.5596,106.6668,107.7697,108.8689,109.9638],[3.0551,3.1757,3.2928,3.4052,3.5118,3.612,3.7069,3.7976,3.8831,3.9651,4.0435,4.1194,4.1941,4.2677,4.3417,4.4149,4.4886,4.5616,4.6339]],"g":[[85.7153,87.4462,89.1004,90.6797,92.1906,93.6444,95.0515,96.4187,97.7493,99.0448,100.3058,101.5337,102.7312,103.9021,105.0494,106.1748,107.2788,108.3613,109.4233],[3.2267,3.33,3.4313,3.5302,3.6259,3.7186,3.8078,3.8963,3.9813,4.0658,4.1476,4.2279,4.3075,4.3847,4.4604,4.5358,4.6108,4.6834,4.7566]]},"a7":[61,66,69,72,75,78,81,84,87,90,93,96,99,102,105,108,111,114,117,120,123,126,129,132,135,138,141,144,147,150,153,156,159,162,165,168,171,174,177,180,183,186,189,192,195,198,201,204,207,210,213,216,219,222,225,228],"h7":{"b":[[96.5,110.3,124.0],[98.7,112.9,127.1],[99.9,114.5,129.0],[101.2,116.0,130.7],[102.4,117.4,132.5],[103.6,118.9,134.2],[104.7,120.3,135.9],[105.9,121.7,137.6],[107.0,123.1,139.3],[108.1,124.5,140.9],[109.2,125.9,142.6],[110.3,127.3,144.2],[111.4,128.6,145.8],[112.4,129.9,147.4],[113.5,131.3,149.0],[114.5,132.6,150.6],[115.6,133.9,152.2],[116.6,135.2,153.8],[117.6,136.5,155.3],[118.7,137.8,156.9],[119.7,139.1,158.5],[120.7,140.4,160.1],[121.8,141.7,161.7],[122.9,143.1,163.3],[124.1,144.5,165.0],[125.3,146.0,166.7],[126.5,147.5,168.5],[127.8,149.1,170.3],[129.2,150.7,172.2],[130.7,152.4,174.2],[132.2,154.2,176.3],[133.8,156.0,178.3],[135.4,157.9,180.4],[137.0,159.7,182.4],[138.6,161.5,184.4],[140.1,163.2,186.3],[141.6,164.8,188.0],[143.0,166.3,189.6],[144.3,167.7,191.1],[145.5,169.0,192.4],[146.7,170.1,193.5],[147.7,171.1,194.6],[148.7,172.1,195.4],[149.6,172.9,196.2],[150.4,173.6,196.9],[151.1,174.2,197.4],[151.7,174.7,197.8],[152.2,175.2,198.1],[152.7,175.5,198.3],[153.1,175.8,198.4],[153.4,176.0,198.5],[153.7,176.1,198.6],[154.0,176.3,198.6],[154.2,176.4,198.5],[154.5,176.5,198.5],[154.6,176.5,198.4]],"g":[[95.3,109.6,123.9],[97.4,112.2,127.0],[98.6,113.7,128.8],[99.8,115.1,130.5],[100.9,116.6,132.2],[102.1,118.0,133.9],[103.2,119.4,135.5],[104.4,120.8,137.2],[105.6,122.2,138.9],[106.8,123.7,140.6],[108.0,125.1,142.3],[109.2,126.6,143.9],[110.4,128.0,145.7],[111.6,129.5,147.4],[112.9,131.0,149.1],[114.2,132.5,150.8],[115.5,134.0,152.6],[116.8,135.5,154.3],[118.1,137.1,156.1],[119.4,138.6,157.8],[120.8,140.2,159.6],[122.2,141.8,161.4],[123.6,143.4,163.1],[125.1,145.0,164.9],[126.5,146.6,166.7],[127.9,148.2,168.4],[129.3,149.7,170.1],[130.7,151.2,171.8],[132.0,152.7,173.3],[133.3,154.0,174.7],[134.5,155.2,176.0],[135.6,156.4,177.2],[136.5,157.4,178.2],[137.4,158.3,179.2],[138.2,159.1,179.9],[139.0,159.8,180.6],[139.6,160.4,181.2],[140.1,160.9,181.6],[140.6,161.3,182.0],[141.0,161.7,182.3],[141.4,162.0,182.5],[141.7,162.2,182.7],[141.9,162.4,182.8],[142.2,162.5,182.9],[142.3,162.6,182.9],[142.5,162.7,182.9],[142.6,162.8,182.9],[142.8,162.9,182.9],[142.9,162.9,182.9],[143.0,163.0,182.9],[143.1,163.0,182.9],[143.2,163.1,182.9],[143.3,163.1,182.9],[143.4,163.1,182.9],[143.5,163.1,182.8],[143.5,163.2,182.8]]},"wa":[0,1,2,3,4,5,6,7,8,9,10,11,12,15,18,21,24,27,30,33,36,39,42,45,48,51,54,57,60],"wfa":{"b":[[0.3487,3.3464,0.14602],[0.2297,4.4709,0.13395],[0.197,5.5675,0.12385],[0.1738,6.3762,0.11727],[0.1553,7.0023,0.11316],[0.1395,7.5105,0.1108],[0.1257,7.934,0.10958],[0.1134,8.297,0.10902],[0.1021,8.6151,0.10882],[0.0917,8.9014,0.10881],[0.082,9.1649,0.10891],[0.073,9.4122,0.10906],[0.0644,9.6479,0.10925],[0.0413,10.3108,0.11007],[0.0211,10.9385,0.11119],[0.0029,11.5486,0.11261],[-0.0137,12.1515,0.11426],[-0.0289,12.7401,0.11604],[-0.0431,13.3,0.11781],[-0.0564,13.8309,0.11953],[-0.0689,14.3429,0.12116],[-0.0808,14.8466,0.12271],[-0.092,15.3486,0.12425],[-0.1028,15.8497,0.12586],[-0.1131,16.3489,0.12759],[-0.123,16.8471,0.12943],[-0.1325,17.3452,0.13133],[-0.1417,17.8422,0.13325],[-0.1506,18.3366,0.13517]],"g":[[0.3809,3.2322,0.14171],[0.1714,4.1873,0.13724],[0.0962,5.1282,0.13],[0.0402,5.8458,0.12619],[-0.005,6.4237,0.12402],[-0.043,6.8985,0.12274],[-0.0756,7.297,0.12204],[-0.1039,7.6422,0.12178],[-0.1288,7.9487,0.12181],[-0.1507,8.2254,0.12199],[-0.17,8.48,0.12223],[-0.1872,8.7192,0.12247],[-0.2024,8.9481,0.12268],[-0.2384,9.6008,0.12299],[-0.2637,10.2315,0.12309],[-0.2815,10.8534,0.12335],[-0.2941,11.4775,0.1239],[-0.3032,12.1015,0.12472],[-0.3101,12.7055,0.12587],[-0.3155,13.2837,0.12737],[-0.3201,13.8503,0.12919],[-0.3243,14.414,0.13135],[-0.3283,14.9727,0.13376],[-0.3322,15.524,0.1363],[-0.3361,16.0697,0.13884],[-0.34,16.6133,0.14132],[-0.344,17.1551,0.14371],[-0.3479,17.6916,0.146],[-0.3518,18.2193,0.14821]]},"th":{"b":[12.0,12.24,12.49,12.79,13.05,13.29,13.55,13.84,14.09,14.31,14.63,14.88,15.13,15.4,15.66,15.91,16.17,16.46,16.72,16.98,17.29,17.61,17.92,18.26,18.57,18.91,19.24,19.56,19.92,20.24,20.54,20.88,21.22,21.59,21.98,22.37,22.79,23.23,23.65,24.08,24.53,25.01,25.53,26.04,26.56,27.14,27.7,28.3,28.92,29.52,30.08,30.72,31.36,32.03,32.7,33.36,33.99,34.66,35.3,35.92,36.58,37.3,38.04,38.78,39.52,40.19,40.9,41.73,42.59,43.44,44.31,45.21,46.15,47.17,48.12,49.04,49.95,50.87,51.79,52.73,53.61,54.47,55.35,56.25,57.16,58.07,58.93,59.76,60.54,61.31,62.04,62.77,63.47,64.15],"g":[11.88,12.11,12.34,12.58,12.83,13.09,13.35,13.65,13.94,14.23,14.52,14.8,15.05,15.34,15.61,15.89,16.16,16.43,16.71,16.98,17.28,17.59,17.9,18.23,18.54,18.87,19.19,19.53,19.88,20.21,20.56,20.93,21.28,21.66,22.06,22.46,22.91,23.34,23.83,24.31,24.79,25.31,25.81,26.35,26.92,27.52,28.08,28.63,29.22,29.85,30.53,31.24,31.99,32.79,33.64,34.51,35.34,36.15,36.96,37.78,38.62,39.53,40.44,41.31,42.19,43.09,44.0,44.86,45.66,46.51,47.37,48.23,49.08,49.9,50.66,51.45,52.3,53.19,54.19,55.16,56.07,56.99,57.87]},"f":[["นมแม่","นมแม่",20.0,1.4],["นมแม่","นมแม่ + HMF",25.0,3.1],["Premature / post discharge","Enfalac premature",24.0,3.0],["Premature / post discharge","Pre NAN",24.0,2.9],["Premature / post discharge","Hi-Q LBW",24.0,3.3],["Premature / post discharge","S-26 PDF Gold",22.0,2.6],["Premature / post discharge","Similac Neosure",22.0,2.6],["Premature / post discharge","Enfalac catch up care",22.0,2.7],["Infant formula สูตร 1","Enfalac A+1",20.0,2.1],["Infant formula สูตร 1","Similac 1 AIQ Plus",20.0,2.1],["Infant formula สูตร 1","Hi-Q Super Gold 1",20.0,2.1],["Infant formula สูตร 1","Hi-Q Probio ProteQ 1",20.0,2.0],["Infant formula สูตร 1","Lactogen 1",20.0,2.1],["Infant formula สูตร 1","BEBE 1",20.0,1.9],["Infant formula สูตร 1","S-26 SMA",20.0,2.0],["Infant formula สูตร 1","Dumex Dulac Super Mix 1",20.0,2.1],["Infant formula สูตร 1","SNOW",20.0,2.4],["Infant formula สูตร 1","DG-1 (นมแพะ)",20.0,2.0],["Follow-up สูตร 2","Enfalac A+2",20.0,3.2],["Follow-up สูตร 2","Similac 2 AIQ Plus",20.0,3.2],["Follow-up สูตร 2","Hi-Q Super Gold 2",20.0,3.2],["Follow-up สูตร 2","Hi-Q Probio ProteQ 2",20.0,3.1],["Follow-up สูตร 2","Lactogen 2",20.0,3.0],["Follow-up สูตร 2","BEAR 2",20.0,2.9],["Follow-up สูตร 2","S-26 Promil",20.0,3.3],["Follow-up สูตร 2","Dumex Dupro 2",20.0,3.0],["Follow-up สูตร 2","DG-2 (นมแพะ)",20.0,3.2],["Lactose-free","Enfalac LF",20.0,2.1],["Lactose-free","Similac LF",20.0,2.1],["Lactose-free","Nan LF",20.0,2.2],["Lactose-free","Hi-Q LF",20.0,2.4],["Lactose-free","S-26 LF",20,null],["Soy","Isomil AI Q plus 1",20.0,2.5],["Soy","Isomil plus AI Q plus (1 ปีขึ้นไป)",20.0,3.1],["Soy","Enfalac A+ Soy care",20.0,2.5],["Soy","Hi-Q soy",20.0,2.7],["Partially hydrolyzed","Nan optipro HA 1",20.0,1.9],["Partially hydrolyzed","Nan optipro HA 2",20.0,3.0],["Partially hydrolyzed","Enfalac HA",20.0,2.5],["Partially hydrolyzed","Hi-Q HA1",20.0,2.2],["Partially hydrolyzed","Hi-Q HA2",21.0,2.3],["Partially hydrolyzed","Hi-Q comfort",20.0,2.3],["Partially hydrolyzed","Similac comfort 1",20.0,2.3],["Partially hydrolyzed","Similac comfort 2",20.0,3.2],["Partially hydrolyzed","Enfalac gentle care",20.0,2.3],["Extensively hydrolyzed","Pregestimil",20.0,2.8],["Extensively hydrolyzed","Alimentum",20.0,2.8],["Extensively hydrolyzed","Nutramigen",20.0,2.8],["Extensively hydrolyzed","Hi-Q Pepti",20.0,2.4],["Extensively hydrolyzed","Hi-Q Pepti Gastro",20.0,2.7],["Extensively hydrolyzed","Alfare",20.0,3.0],["Amino acid-based","Puramino",20.0,2.8],["Amino acid-based","Neocate LCP",20.0,2.7],["Amino acid-based","Neocate Advance",30.0,2.5],["MCT / peptide","Pan-Enteral",20.0,3.0],["MCT / peptide","Portagen",30.0,3.5],["MCT / peptide","Peptamen Junior",30.0,3.0],["MCT / peptide","Peptamen",30.0,4.0],["Supplement เด็ก","Infatrini",30.0,2.6],["Supplement เด็ก","Milnutri SURE",30.0,2.9],["Supplement เด็ก","Nutren Junior",30.0,3.0],["Supplement เด็ก","Pediasure 1+",30.0,3.0],["Supplement เด็ก","Pediasure (สูตรเดิม)",30.0,3.0],["Supplement เด็ก","NutriniDrink (ชนิดผง)",45.0,2.3],["Supplement เด็ก","NutriniDrink (ชนิดน้ำ)",45.0,2.2],["Supplement เด็ก","S-26 PE Gold",30.0,3.5],["Supplement ผู้ใหญ่ / เฉพาะโรค","Ensure",30.0,3.7],["Supplement ผู้ใหญ่ / เฉพาะโรค","Isocal",30.0,3.25],["Supplement ผู้ใหญ่ / เฉพาะโรค","Jevity",30.0,3.8],["Supplement ผู้ใหญ่ / เฉพาะโรค","Nutren fiber",30.0,4.0],["Supplement ผู้ใหญ่ / เฉพาะโรค","Nutren balance",30.0,3.8],["Supplement ผู้ใหญ่ / เฉพาะโรค","Boost Optimum",30.0,4.1],["Supplement ผู้ใหญ่ / เฉพาะโรค","GEN DM",30.0,3.8],["Supplement ผู้ใหญ่ / เฉพาะโรค","Glucerna SR",28.0,5.0],["Supplement ผู้ใหญ่ / เฉพาะโรค","Glucerna liquid",30.0,4.6],["Supplement ผู้ใหญ่ / เฉพาะโรค","Aminoleban-oral",30.0,6.4],["Supplement ผู้ใหญ่ / เฉพาะโรค","Neo-mune",30.0,6.3],["Supplement ผู้ใหญ่ / เฉพาะโรค","Oral impact",30.0,5.6],["Supplement ผู้ใหญ่ / เฉพาะโรค","Nepro HP liquid",54.0,4.5],["Supplement ผู้ใหญ่ / เฉพาะโรค","Prosure liquid",38.0,5.2],["Supplement ผู้ใหญ่ / เฉพาะโรค","ONCE PRO",0,4.9],["Supplement ผู้ใหญ่ / เฉพาะโรค","Ma-beedee",30.0,3.9],["Supplement ผู้ใหญ่ / เฉพาะโรค","Blendera MF",30.0,4.1],["Supplement ผู้ใหญ่ / เฉพาะโรค","D care",30.0,4.8],["อาหารปั่น (BD)","BD เด็ก 1:1",30.0,2.6],["อาหารปั่น (BD)","BD เด็ก 1.2:1",36.0,2.5],["อาหารปั่น (BD)","BD เด็ก 1.5:1",45.0,2.5],["อาหารปั่น (BD)","BD ผู้ใหญ่ 1:1",30.0,5.0],["อาหารปั่น (BD)","BD ผู้ใหญ่ 1.2:1",36.0,4.2],["อาหารปั่น (BD)","BD ผู้ใหญ่ 1.5:1",45.0,3.3],["นมอายุ 1 ปีขึ้นไป","นมกล่อง/พาสเจอร์ไรซ์ รสจืด",20.0,4.7],["นมอายุ 1 ปีขึ้นไป","นมกล่อง ไขมันต่ำ",13.0,7.0],["นมอายุ 1 ปีขึ้นไป","นม 0% ไขมัน",10.5,9.3],["นมอายุ 1 ปีขึ้นไป","Bear 1+",20,3.5],["นมอายุ 1 ปีขึ้นไป","Carnation 1+",20,2.9],["นมอายุ 1 ปีขึ้นไป","Lactogen 3",20,2.8],["นมอายุ 1 ปีขึ้นไป","GEN I nuti vi-plus 3",20,2.9],["นมอายุ 1 ปีขึ้นไป","Enfagrow A+3",20,3.9],["นมอายุ 1 ปีขึ้นไป","Similac 3+ AIQ plus",20,4.0],["นมอายุ 1 ปีขึ้นไป","NAN optipro HA3",20,3.1],["นมอายุ 1 ปีขึ้นไป","DG3 (นมแพะ)",20,3.6],["นมอายุ 1 ปีขึ้นไป","S-26 Progress Gold 3",20,3.3],["นมอายุ 1 ปีขึ้นไป","Dumil 3 plus",20,3.8],["นมอายุ 1 ปีขึ้นไป","Hi-Q 1 plus Super Gold",20,3.9],["นมอายุ 1 ปีขึ้นไป","Alacta 3+",20,4.7],["นมอายุ 1 ปีขึ้นไป","Hi-Q 1 plus Probio ProteQ",20,2.9],["นมอายุ 1 ปีขึ้นไป","Dugrow 4",20,4.1],["นมอายุ 1 ปีขึ้นไป","Hi-Q 3 plus Probio ProteQ",20,3.5],["นมอายุ 1 ปีขึ้นไป","Enfagrow 4",20,4.1],["นมอายุ 1 ปีขึ้นไป","Similac 4 AIQ plus",20,4.3],["นมอายุ 1 ปีขึ้นไป","GEN nuti vi-plus 4",20,3.8],["IEM formula","BCAD1",0,3.2],["IEM formula","BCAD2",0,5.9],["IEM formula","LMD",0,3.2],["IEM formula","OA1",0,3.1],["IEM formula","OA2",0,5.1],["IEM formula","Phenyl-free 1",0,3.2],["IEM formula","Phenyl-free 2",0,5.4],["IEM formula","PFD1",0,0.0],["IEM formula","PFD2",0,0.0],["IEM formula","GA",0,3.0],["IEM formula","WND1",0,1.3],["IEM formula","WND2",0,2.0],["IEM formula","TYROS1",0,3.3],["IEM formula","TYROS2",0,5.4]],"pre":[["OliClinomel N4-550E",0.6067,0.08,0.022],["OliClinomel N7-1000E",1.2,0.16,0.04],["Kabiven PI",0.6944,0.0674,0.0243],["Kabiven",0.8772,0.0975,0.0331],["SmofKabiven PI",0.7,0.071,0.032],["SmofKabiven",1.1156,0.1268,0.0507],["NuTRIflex Lipid Peri",0.7653,0.064,0.032],["NuTRIflex Lipid V.R.",1.18,0.144,0.0574],["Bfluid",0.42,0.075,0.03],["Glucolyte-2",0.3,0.075,0.0]]};
+const n=v=>{if(v===''||v==null)return NaN;const s=String(v).replace(/[๐-๙]/g,c=>c.charCodeAt(0)-3664).replace(/,/g,'').trim();return /^\d*\.?\d+$|^\d+\.$/.test(s)?parseFloat(s):NaN};
+const fx=(x,d=0)=>{const r=Number(x).toFixed(d);return (+r===0?(0).toFixed(d):r).replace(/\B(?=(\d{3})+(?!\d)(?=\.|$))/g,',')};
+const lerp=(a,i)=>{const k=Math.min(Math.floor(i),a.length-2);const f=i-k;return Array.isArray(a[k])?a[k].map((v,j)=>v+(a[k+1][j]-v)*f):a[k]+(a[k+1]-a[k])*f};
+const at=(xs,a,x)=>{let k=0;while(k<xs.length-2&&xs[k+1]<=x)k++;return lerp([a[k],a[k+1]],(x-xs[k])/(xs[k+1]-xs[k]))};
+function zl(y,L,M,s){const sd=z=>M*Math.pow(1+L*s*z,1/L);let z=Math.abs(L)<1e-6?Math.log(y/M)/s:(Math.pow(y/M,L)-1)/(L*s);if(z>3)z=3+(y-sd(3))/(sd(3)-sd(2));if(z<-3)z=-3+(y-sd(-3))/(sd(-2)-sd(-3));return z}
+function age(S){const y=n(S.y),m=n(S.m),d=n(S.d);if(isNaN(y)&&isNaN(m)&&isNaN(d))return NaN;return (y||0)*12+(m||0)+(d||0)/30.4375}
+function growth(S){
+  const g={notes:[]},A=age(S),w=n(S.w),h=n(S.h),b=S.sex==='ชาย'?'b':S.sex==='หญิง'?'g':'';g.A=A;g.w=w;g.h=h;
+  if(isNaN(A)||!b)return g;
+  let a=A;const ga=n(S.ga);
+  if(S.pre==='ใช่'&&ga>=22&&ga<37&&A<24){a=A-(40-ga)*7/30.4375;g.cor=a;
+    if(a<0){g.notes.push('อายุครรภ์ยังไม่ครบ 40 สัปดาห์ ให้ plot ใน preterm growth chart');return g}}
+  g.a=a;
+  if(h>0&&a<=228){const t=a<24?[lerp(D.lfa[b][0],a),lerp(D.lfa[b][1],a)]:a<=60?[lerp(D.hfa[b][0],(a-24)/2),lerp(D.hfa[b][1],(a-24)/2)]:(v=>[v[1],(v[2]-v[0])/6])(at(D.a7,D.h7[b],Math.max(a,61)));
+    g.hfa={p:h/t[0]*100,z:(h-t[0])/t[1]}}
+  if(w>0&&a<=60){const t=at(D.wa,D.wfa[b],a);g.wfa={p:w/t[1]*100,z:zl(w,...t)}}
+  if(w>0&&h>0){g.bmi=w/(h/100)**2;const L=b==='b'?-.3521:-.3833;
+    if(a<24&&h>=45&&h<=110){const M=lerp(D.wfl[b][0],h-45),s=lerp(D.wfl[b][1],h-45);g.wfh={p:w/M*100,z:zl(w,L,M,s),r:'WHO 2006'}}
+    else if(a>=24&&a<60&&h>=65&&h<=120){const M=lerp(D.wfh[b][0],h-65),s=lerp(D.wfh[b][1],h-65);g.wfh={p:w/M*100,z:zl(w,L,M,s),r:'WHO 2006'}}
+    else if(a>=24&&h>=86&&h<=85+D.th[b].length){g.wfh={p:w/lerp(D.th[b],h-86)*100,r:'เด็กไทย 2542'}}
+    else g.notes.push('ส่วนสูงอยู่นอกช่วงตาราง WFH')}
+  if(g.wfh){const p=g.wfh.p,z=g.wfh.z;g.wfh.s=z===undefined?'':z<-3?'WHO severe':z<-2?'WHO moderate':'';g.wfh.t=p<70?'severe wasting':p<80?'moderate wasting':p<90?'mild wasting':z!==undefined?(z>3?'obesity':z>2?'overweight':'ปกติ'):p>200?'morbid obesity':p>160?'severe obesity':p>140?'moderate obesity':p>120?'mild obesity':p>110?'overweight':'ปกติ'}
+  if(g.hfa){const p=g.hfa.p;g.hfa.t=p<85?'severe stunting':p<90?'moderate stunting':p<95?'mild stunting':'ปกติ'}
+  if([g.hfa,g.wfa,g.wfh].some(v=>v&&Math.abs(v.z)>6)||g.hfa&&(g.hfa.p<60||g.hfa.p>130)||g.wfh&&(g.wfh.p<45||g.wfh.p>300))g.odd=1;
+  const w0=n(S.w0),wd=n(S.wd);if(w>0&&w0>0&&wd>0)g.dw={p:(w-w0)/w0*100,g:(w-w0)*1000/wd,d:wd,w0};
+  return g}
+const pre0=x=>D.pre.find(p=>p[0]===x);
+/* one day of intake. kcal: dextrose 3.4/g, amino acid 4/g, lipid 20% 2/mL, 1 oz = 30 mL */
+function day(I,w){
+  const r={vol:0,en:0,pn:0,pro:0,gir:0,ng:0,skip:[],nop:[],lines:[],ok:0,scaled:0,bad:0};
+  for(const i of I){const v=n(i.v),k=n(i.n);
+    if(i.t==='milk'){const f=D.f.find(x=>x[1]===i.f),c=n(i.c),V=v*k;if(!i.f||!(V>0)){r.bad++;continue}
+      r.vol+=V;const un=i.m==='c'?['mL/ชม.','ชม.']:['mL','มื้อ'],tb=i.r&&i.r!=='ปาก'&&i.m!=='c',dh=n(i.dh);if(tb&&!(dh>0))r.bad++;
+      r.lines.push(`- ${i.f}${c>0?` ${c} kcal/oz`:' (ไม่ได้ระบุความเข้มข้น)'} ${fx(v,v%1?1:0)} ${un[0]} x ${fx(k,k%1?1:0)} ${un[1]}${i.r?` ทาง ${i.r}`:''}${tb?(dh>0?` drip in ${fx(dh,dh%1?1:0)} ชม.`:' (ไม่ได้ระบุเวลา drip)'):''} = ${fx(V)} mL`);
+      if(c>0){const e=V/30*c;r.en+=e;r.ok++;if(f&&f[3]!=null){r.pro+=e*f[3]/100;if(f[2]&&Math.abs(f[2]-c)>.6)r.scaled++}else r.nop.push(i.f)}else{r.skip.push(i.f);r.nop.push(i.f)}}
+    else if(i.t==='iv'){const V=v*k,d=n(i.d);if(!(V>0)||isNaN(d)){r.bad++;continue}
+      const g=V*d/100;r.vol+=V;r.pn+=g*3.4;r.ok++;if(g&&w>0){r.gir+=g*1000/w/k/60;r.ng++}
+      r.lines.push(`- IV ${d?d+'%D':''}${i.s?(d?'/':'')+i.s:d?'W':''}${i.add?' + '+i.add:''} ${fx(v,v%1?1:0)} mL/ชม. x ${fx(k,k%1?1:0)} ชม. = ${fx(V)} mL`)}
+    else if(i.t==='pn'){const V=v,h=k;if(!(V>0)||!(h>0)||!i.p){r.bad++;continue}
+      const P=pre0(i.p);let g,a,e;
+      if(P){e=V*P[1];g=V*P[2];a=V*P[3]}
+      else{const d=n(i.d),q=n(i.a);if(isNaN(d)||isNaN(q)||i.u==='g/kg/วัน'&&!(w>0)){r.bad++;continue}g=V*d/100;a=i.u==='g/kg/วัน'?q*w:i.u==='g/วัน'?q:V*q/100;e=g*3.4+a*4}
+      r.vol+=V;r.pn+=e;r.pro+=a;r.ok++;if(g&&w>0){r.gir+=g*1000/w/h/60;r.ng++}
+      r.lines.push(`- PN ${P?i.p:`ผสมเอง dextrose ${i.d}%, amino acid ${i.a}${i.u==='%'?'%':' '+i.u}`}${i.x?' ทาง '+i.x:''} ${fx(V)} mL ใน ${fx(h)} ชม.`)}
+    else if(i.t==='lip'){if(!(v>0)||!(k>0)){r.bad++;continue}r.vol+=v;r.pn+=v*2;r.ok++;
+      r.lines.push(`- IV lipid 20% ${fx(v,v%1?1:0)} mL ใน ${fx(k)} ชม.${w>0?` (${fx(v*.2/w,1)} g/kg)`:''}`)}
+    else if(i.t==='food'){const M=[['b','เช้า'],['l','กลางวัน'],['e','เย็น']].filter(x=>i[x[0]]);if(!M.length&&!i.o){r.bad++;continue}
+      r.skip.push('อาหาร');r.nop.push('อาหาร');r.lines.push(`- ${i.k||'อาหาร'}: ${M.map(x=>`${x[1]} ${i[x[0]]}`).join(', ')}${i.o?`${M.length?' ':''}(${i.o})`:''}`)}
+    else if(i.t==='bf'){if(!(k>0)){r.bad++;continue}r.skip.push('นมแม่จากเต้า');r.nop.push('นมแม่จากเต้า');r.lines.push(`- ดูดนมแม่จากเต้า ${fx(k)} ครั้ง${i.o?` (${i.o})`:''}`)}
+    else if(i.t==='wat'){if(!(v>0)){r.bad++;continue}r.vol+=v;r.lines.push(`- ${i.o||'น้ำ'} ${fx(v)} mL`)}
+  }
+  const u=a=>[...new Set(a)].join(', ');r.sum='';
+  if(w>0&&r.lines.length){const e=r.en+r.pn,P=[];
+    if(r.vol)P.push(`น้ำ ${fx(r.vol/w)} mL/kg`);
+    if(r.ok)P.push(`พลังงาน ${fx(e/w)} kcal/kg${r.en&&r.pn?` (ทางเดินอาหาร ${fx(r.en/w)}, IV/PN ${fx(Math.round(e/w)-Math.round(r.en/w))})`:''}`);
+    if(r.ok&&(r.pro>0||!r.nop.length))P.push(`protein ${fx(r.pro/w,r.pro?1:0)} g/kg`);
+    if(r.ng)P.push(`GIR ${fx(r.gir,1)} mg/kg/min${r.ng>1?' (ถ้าให้พร้อมกัน)':''}`);
+    r.sum=P.join(' | ');r.note=[r.skip.length?`พลังงานยังไม่รวม ${u(r.skip)}`:'',r.nop.filter(x=>!r.skip.includes(x)).length?`protein ยังไม่รวม ${u(r.nop.filter(x=>!r.skip.includes(x)))}`:'',r.scaled?'protein คิดตามสัดส่วนสูตร ถ้าเพิ่มพลังงานด้วย MCT หรือ dextrin ค่าจริงจะต่ำกว่านี้':''].filter(Boolean)}
+  return r}
+const PO=a=>a<24?4:a<192?3.2:2.4;
+function flags(S,g){const F=[],l=k=>n(S.lab[k]);
+  if(g.wfh&&(g.wfh.p<70||g.wfh.z<-3))F.push(g.wfh.p<70?`WFH ${fx(g.wfh.p,1)}% (ต่ำกว่า 70%)`:`WFH z ${fx(g.wfh.z,1)} (ต่ำกว่า -3)`);
+  if(S.ed==='มี')F.push('บวมหรือ ascites');
+  if(g.dw&&g.dw.p<=-5)F.push(`น้ำหนักลด ${fx(-g.dw.p,1)}% ใน ${fx(g.dw.d)} วัน`);
+  if(S.ls==='มีผล'){const c=(k,t,lo,hi)=>{const v=l(k);if(v<lo)F.push(`${t} ต่ำ (${v})`);else if(v>hi)F.push(`${t} สูง (${v})`)};
+    c('K','K',3.5,5.5);if(!isNaN(g.A))c('PO4','PO4',PO(g.A),99);c('Mg','Mg',1.6,99);c('Na','Na',130,150);c('Glucose','glucose',60,180);c('TG','TG',0,400)}
+  return F}
+const LA=[['ALP','alkaline phosphatase|alk\\.? ?phos|ALP'],['DB','direct bilirubin|d\\.? ?bil(?:irubin)?|DB'],['TB','total bilirubin|t\\.? ?bil(?:irubin)?|TB'],['Na','sodium|Na\\+?'],['K','potassium|K\\+?'],['Cl','chloride|Cl-?'],['HCO3','bicarbonate|T?CO2|HCO3-?'],['BUN','BUN'],['Cr','creatinine|crea|Cr'],['Ca','calcium|Ca\\+?'],['PO4','inorganic phosphorus|phosphorus|phosphate|phos|PO4'],['Mg','magnesium|Mg'],['Glucose','glucose|FBS|FPG|blood sugar|DTX'],['Albumin','albumin|alb'],['AST','AST|SGOT'],['ALT','ALT|SGPT'],['TG','triglycerides?|TG'],['Hb','ha?emoglobin|Hgb|Hb']];
+function parseLab(t){t=String(t).replace(/[๐-๙]/g,c=>c.charCodeAt(0)-3664);const o={};
+  for(const [k,a] of LA){const re=new RegExp('(^|[^A-Za-z0-9])('+a+')(?![A-Za-z])[^0-9\\n]{0,24}?(\\d+(?:\\.\\d+)?)','i'),m=t.match(re);
+    if(m){o[k]=m[3];const s=m.index+m[1].length,e=m.index+m[0].length;t=t.slice(0,s)+' '.repeat(e-s)+t.slice(e)}}
+  return o}
+function hday(a){if(!/^\d{4}-\d\d-\d\d$/.test(a||''))return NaN;const [y,m,d]=a.split('-').map(Number),t=new Date();return Math.round((Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())-Date.UTC(y,m-1,d))/864e5)+1}
+/*END*/
+const T='text';
+const RS=[
+['pn','เริ่มหรือปรับ PN','เช่น ขอเป้าพลังงานและสูตร PN เริ่มต้น',[['m','เหตุที่ใช้ทางเดินอาหารไม่ได้หรือไม่พอ',['Bowel obstruction / ileus','หลังผ่าตัดช่องท้อง','NEC','High output / ถ่ายเหลวมาก','Chylothorax / chylous ascites','รับ feed ไม่ได้','อื่นๆ']],['o','สายที่มี',['Peripheral','PICC','Central line','ยังไม่มี']],['n','NPO หรือกินได้น้อยมาแล้ว','วัน']]],
+['mal','Malnutrition หรือน้ำหนักไม่ขึ้น','เช่น ช่วยหาสาเหตุและวาง catch-up',[['m','อาการร่วม',['กินน้อย','เลือกกิน','อาเจียน','ถ่ายเหลวเรื้อรัง','กลืนลำบาก / สำลัก','ไข้เรื้อรัง','ไม่มี']],['n','เป็นมานาน','วัน']]],
+['ft','Feeding intolerance หรือ tube feeding','เช่น ควรเพิ่ม feed อย่างไร',[['m','อาการ',['อาเจียน','ท้องอืด','ถ่ายเหลว','Gastric content ค้าง','ถ่ายเป็นเลือด','ท้องผูก']],['o','ทางให้อาหาร',['ปาก','OG / NG','NJ','Gastrostomy','Jejunostomy']]]],
+['fm','เลือกหรือปรับสูตรนม','เช่น ควรใช้สูตรใด ความเข้มข้นเท่าไร',[['m','เหตุผล',['สงสัยแพ้นมวัว','ยืนยันแพ้นมวัวแล้ว','Lactose intolerance','Fat malabsorption / cholestasis','ต้องการพลังงานเพิ่ม','จำกัดน้ำ']]]],
+['ds','อาหารเฉพาะโรค','เช่น ขอสูตรและข้อจำกัดของสารอาหาร',[['o','กลุ่มโรค',['IEM','Chylothorax / chylous ascites','CKD / dialysis','โรคตับ / cholestasis','Ketogenic diet','เบาหวาน','อื่นๆ']]]],
+['if','Intestinal failure หรือ short bowel','เช่น เพิ่ม enteral ได้หรือยัง',[['n','ลำไส้เล็กที่เหลือ','cm'],['o','Ileocecal valve',['มี','ไม่มี','ไม่ทราบ']],['n','Stoma / stool output เมื่อวาน','mL']]],
+['rf','เสี่ยง refeeding','เช่น ขอแผนเริ่มพลังงานและการติดตาม lab',[['n','กินได้น้อยมากมาแล้ว','วัน'],['o','Thiamine',['ให้แล้ว','ยังไม่ให้']],['o','เริ่มอาหารหรือ dextrose แล้ว',['เริ่มแล้ว','ยังไม่เริ่ม']]]],
+['ob','Obesity','เช่น ขอแผนอาหารและการตรวจ comorbidity',[['m','โรคร่วม',['OSA','ความดันสูง','Prediabetes / DM','Dyslipidemia','Fatty liver','ยังไม่ได้ตรวจ']]]],
+['dc','วางแผนโภชนาการกลับบ้าน','เช่น ขอสูตรและนัดติดตาม',[['o','ทางให้อาหารที่บ้าน',['ปาก','NG','Gastrostomy','Home PN']],['t','ผู้ดูแลหลักและข้อจำกัดที่บ้าน']]],
+['ot','อื่นๆ','พิมพ์คำถามที่อยากให้ตอบ',[['t','ระบุเรื่องที่ปรึกษา']]]];
+const PE=[['muscle','กล้ามเนื้อ',['Temporal wasting','Clavicle เด่น','แขนขาลีบ','ก้นลีบ']],['fat','ไขมันใต้ผิวหนัง',['Orbital fat ลดลง','แก้มตอบ','Triceps บาง','ซี่โครงเห็นชัด']],['edema','บวม',['หลังเท้า','หน้าแข้ง','ก้นกบ / หลัง','หน้า','ทั้งตัว']],['skin','ผิวหนัง ผม เล็บ',['ผื่นรอบปาก / ก้น / ปลายมือเท้า','ผิวคล้ำลอกเป็นแผ่น','Petechiae / perifollicular hemorrhage','แผลหายช้า','ผมบางหลุดง่าย','เล็บรูปช้อน']],['mouth','ปาก',['เหงือกบวมเลือดออก','ฟันผุ','กลืนลำบาก']],['abd','ท้อง',['Distension','ตับโต','ม้ามโต','Ascites','กดเจ็บ','Bowel sound ลดลง']]];
+const PX=[['eye','ตา',['เหลือง','Bitot spot','กลอกตาผิดปกติ']],['cr','หัวใจและปอด',['Tachycardia','Murmur','หายใจเร็ว / retraction','ใช้ O2 หรือ ventilator']],['neu','ระบบประสาท',['ซึม / สับสน','Hypotonia','ชา / อ่อนแรง','Ataxia','พัฒนาการช้า','Cerebral palsy']],['bone','กระดูก',['ข้อมือโต','Rachitic rosary','ขาโก่ง','ปวดกระดูก / ไม่ยอมเดิน']],['dev','สายและ stoma',['OG / NG','NJ','Gastrostomy','Jejunostomy','Ileostomy','Colostomy','PICC / central line']]];
+const SIGN=['Pallor','Xerophthalmia','Hair dyspigmentation','Angular stomatitis','Glossitis','Atrophic lingual papillae','Acanthosis nigricans','Xanthoma','Dry scaly skin'];
+const LAB=[['Na','mmol/L'],['K','mmol/L'],['Cl','mmol/L'],['HCO3','mmol/L'],['BUN','mg/dL'],['Cr','mg/dL'],['Ca','mg/dL'],['PO4','mg/dL'],['Mg','mg/dL'],['Glucose','mg/dL'],['Albumin','g/L'],['AST','U/L'],['ALT','U/L'],['ALP','U/L'],['TB','mg/dL'],['DB','mg/dL'],['TG','mg/dL'],['Hb','g/dL']];
+const NEEDLAB=['pn','mal','rf'],KEY=['K','PO4','Mg','Glucose'];
+const init=()=>({r:'',a:{},y:'',m:'',d:'',sex:'',pre:'',ga:'',adm:'',ud:'',meds:'',da:'',dat:'',fa:'',fat:'',w:'',h:'',w0:'',wd:'',ed:'',I:[[],[]],npo:['',''],tm:'',tk:'',tt:'',sn:{},pe:{},pa:{},po:{},px:false,ls:'',lab:{},labo:'',lp:'',lpm:'',ld:'',as:[],done:'',q:''});
+let S=init();
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const get=k=>k.split('.').reduce((o,x)=>o?.[x],S),set=(k,v)=>{const p=k.split('.'),l=p.pop();p.reduce((o,x)=>o[x]??={},S)[l]=v};
+const num=(k,l,u='',ph='')=>`<label class="f"><span>${l}${u?` <small>${u}</small>`:''}</span><input data-k="${k}" data-num inputmode="decimal" autocomplete="off" value="${E(get(k))}" placeholder="${ph}"></label>`;
+const txt=(k,l,ph='',big)=>`<label class="f"><span>${l}</span>${big?`<textarea data-k="${k}" data-txt autocomplete="off" placeholder="${E(ph)}">${E(get(k))}</textarea>`:`<input data-k="${k}" data-txt autocomplete="off" value="${E(get(k))}" placeholder="${E(ph)}">`}</label><p class="warn" data-w="${k}" hidden></p>`;
+const chip=(k,o,multi)=>`<div class="chips">${o.map(v=>{const c=get(k),on=multi?(c||[]).includes(v):c===v;return `<button type="button" data-${multi?'many':'one'}="${k}" data-v="${E(v)}" aria-pressed="${on}">${E(v)}</button>`}).join('')}</div>`;
+const grp=(l,h,u='')=>`<div class="b" role="group" aria-label="${l}"><span class="lg">${l}${u?` <small>${u}</small>`:''}</span>${h}</div>`;
+const V={
+reason(){const r=RS.find(x=>x[0]===S.r);return `<div class="pick">${RS.map(x=>`<button type="button" data-one="r" data-v="${x[0]}" aria-pressed="${S.r===x[0]}">${x[1]}</button>`).join('')}</div>${r?`<div class="follow">${r[3].map((q,i)=>{const k=`a.${r[0]}${i}`;return q[0]==='m'?grp(q[1],chip(k,q[2],1),'เลือกได้หลายข้อ')+((get(k)||[]).includes('อื่นๆ')?`<div class="b">${txt(k+'x','ระบุ')}</div>`:''):q[0]==='o'?grp(q[1],chip(k,q[2]))+(get(k)==='อื่นๆ'?`<div class="b">${txt(k+'x','ระบุ')}</div>`:''):q[0]==='n'?`<div class="b">${num(k,q[1],q[2])}</div>`:`<div class="b">${txt(k,q[1])}</div>`}).join('')}</div>`:''}`},
+pt(){return `<div class="g g2"><label class="f"><span>วันที่ admit</span><input type="date" data-k="adm" autocomplete="off" value="${E(S.adm)}"></label></div><div class="g g3">${num('y','อายุ','ปี')}${num('m','&nbsp;','เดือน')}${num('d','&nbsp;','วัน*')}</div><p class="hint">*ใส่วันเฉพาะทารกอายุไม่ถึง 1 เดือน</p>
+${grp('เพศ',chip('sex',['ชาย','หญิง']))}
+${grp('คลอดก่อนกำหนด',chip('pre',['ไม่ใช่','ใช่'])+(S.pre==='ใช่'?`<div class="g g2">${num('ga','GA แรกเกิด','สัปดาห์')}</div><p class="hint">อายุไม่ถึง 2 ปี ระบบจะใช้ corrected age ให้</p>`:''))}
+<div class="b">${txt('ud','โรคประจำตัว','เช่น TOF s/p repair หรือ ไม่มี')}</div>
+<div class="b">${txt('meds','ยาที่ได้รับตอนนี้ (เฉพาะที่สำคัญ)','เช่น furosemide, prednisolone')}</div>
+${grp('แพ้ยา',chip('da',['ไม่แพ้','แพ้','ไม่ทราบ'])+(S.da==='แพ้'?`<div class="b">${txt('dat','ยาและอาการ')}</div>`:''))}
+${grp('แพ้อาหาร',chip('fa',['ไม่แพ้','แพ้หรือสงสัย','ไม่ทราบ'])+(S.fa==='แพ้หรือสงสัย'?`<div class="b">${txt('fat','อาหารและอาการ')}</div>`:''))}`},
+gr(){return `<div class="g g2">${num('w','น้ำหนักวันนี้','kg')}${num('h','ส่วนสูง / ความยาว','cm')}</div><p class="hint">อายุไม่ถึง 2 ปีวัดนอน ตั้งแต่ 2 ปีวัดยืน</p>
+<div class="g g2">${num('w0','น้ำหนักครั้งก่อน','kg')}${num('wd','ชั่งเมื่อกี่วันก่อน','วัน')}</div>
+${grp('บวมหรือ ascites',chip('ed',['ไม่มี','มี']))}<div id="grow"></div>`},
+y(){return intake(0)},
+t(){return `${chip('tm',['เหมือนเมื่อวาน','เปลี่ยนจากเมื่อวาน'])}${S.tm==='เปลี่ยนจากเมื่อวาน'?grp('ข้อมูลข้างล่างคือ',chip('tk',['แผนทั้งวัน','ได้จริงถึงตอนนี้'])+(S.tk==='ได้จริงถึงตอนนี้'?`<div class="g g2"><label class="f"><span>ถึงเวลา</span><input type="time" data-k="tt" autocomplete="off" value="${E(S.tt)}"></label></div><p class="hint">แก้จำนวนมื้อและชั่วโมงให้ถึงเวลานี้เท่านั้น</p>`:''))+intake(1):''}`},
+pe(){const row=p=>{const s=S.pe[p[0]];return `<div class="pe"><div><b>${p[1]}</b><div class="seg" role="group" aria-label="${p[1]}">${['ปกติ','ผิดปกติ','ไม่ได้ตรวจ'].map(v=>`<button type="button" data-one="pe.${p[0]}" data-v="${v}" aria-pressed="${s===v}">${v}</button>`).join('')}</div></div>${s==='ผิดปกติ'?chip('pa.'+p[0],p[2],1)+(p[0]==='edema'?`<div style="margin-top:10px">${chip('a.pit',['1+','2+','3+','4+'])}</div>`:'')+`<div style="margin-top:10px">${txt('po.'+p[0],'รายละเอียดเพิ่ม')}</div>`:''}</div>`};
+return `<div class="signs">${SIGN.map((s,i)=>`<div><span id="sg${i}">${s}</span><div role="group" aria-labelledby="sg${i}">${['N','Y'].map(v=>`<button type="button" data-one="sn.${i}" data-v="${v}" aria-pressed="${S.sn[i]===v}">${v}</button>`).join('')}</div></div>`).join('')}</div><h3 class="sub">ตรวจตามระบบ <small>ใส่เท่าที่ตรวจ</small></h3>`+PE.map(row).join('')+(S.px?PX.map(row).join(''):`<div class="add"><button type="button" class="btn" data-px>เพิ่มระบบอื่น: ตา หัวใจและปอด ประสาท กระดูก สายและ stoma</button></div>`)},
+lab(){const nd=NEEDLAB.includes(S.r);return `${chip('ls',['มีผล','ส่งแล้ว รอผล','ยังไม่ได้ส่ง'])}${S.ls==='ยังไม่ได้ส่ง'&&nd?'<p class="warn">เรื่องที่ปรึกษานี้ต้องใช้ K, PO4, Mg และ glucose ควรส่งตรวจเลย</p>':''}${S.ls==='มีผล'?`<div class="g g2"><label class="f"><span>วันที่เจาะ</span><input type="date" data-k="ld" autocomplete="off" value="${E(S.ld)}"></label></div><div class="paste"><label class="f"><span>วางผล lab ให้ระบบแยกใส่ช่อง <small>ไม่บังคับ</small></span><textarea data-k="lp" autocomplete="off" placeholder="เช่น Na 135 K 3.2 Cl 102 Mg 1.8">${E(S.lp)}</textarea></label><p class="hint">ถ่ายรูปใบผล lab แล้วใช้ Live Text (iPhone) หรือ Google Lens (Android) คัดลอกเฉพาะส่วนผล อย่าคัดลอกชื่อหรือ HN หรือคัดลอกจากระบบ lab ของโรงพยาบาลก็ได้</p><button type="button" class="btn" data-parse style="margin-top:8px">แยกค่าใส่ช่อง</button><p class="hint" role="status">${E(S.lpm)}</p></div><div class="labs">${LAB.map(l=>num('lab.'+l[0],l[0],l[1])).join('')}</div><p class="hint">ใส่เท่าที่มี${nd?' ต้องมี K, PO4, Mg และ glucose':''} ตรวจค่าที่ระบบแยกให้ทุกครั้ง</p><div class="b">${txt('labo','Lab อื่นๆ','เช่น ferritin 12 ng/mL, 25-OH vit D 15 ng/mL, CRP 40',1)}</div>`:''}`},
+q(){const r=RS.find(x=>x[0]===S.r);return `${grp('คิดว่าปัญหาหลักคืออะไร',chip('as',['ได้พลังงานไม่พอ','ดูดซึมไม่ดี','สูญเสียหรือใช้พลังงานมาก','เสี่ยง refeeding','ได้พลังงานเกิน','ไม่แน่ใจ'],1),'เลือกได้หลายข้อ')}
+<div class="b">${txt('done','ทำอะไรไปแล้ว','เช่น เพิ่มนมเป็น 24 kcal/oz มา 3 วัน')}</div><div class="b">${txt('q','คำถามที่อยากให้ fellow ตอบ',r?r[2]:'เขียนเป็นคำถาม 1 ข้อ',1)}</div>`}};
+const SEC=[['reason','เรื่องที่ปรึกษา','เลือก 1 ข้อ'],['pt','ผู้ป่วย',''],['gr','การเจริญเติบโต','ระบบคำนวณ WFH, HFA ให้'],['y','อาหารและ IV เมื่อวาน','รวม 24 ชั่วโมง'],['t','อาหารและ IV วันนี้',''],['pe','ตรวจร่างกาย','กด N หรือ Y ให้ครบ 9 อาการ'],['lab','Lab ล่าสุด',''],['q','ประเมินและคำถาม','']];
+const IT={milk:'นม / อาหารทางสาย',food:'ข้าว / อาหาร',bf:'ดูดนมจากเต้า',iv:'IV fluid',pn:'PN',lip:'IV lipid',wat:'น้ำ / อื่นๆ'};
+function intake(d){const npo=S.npo[d]==='NPO';return `<div class="b">${chip('npo.'+d,['NPO'])}${npo?'<p class="hint">งดทางปากและทางสาย ใส่เฉพาะ IV, PN และ lipid</p>':''}</div>`+S.I[d].map((i,j)=>{const k=`I.${d}.${j}.`;let h='';
+if(i.t==='milk')h=`<label class="f"><span>ชื่อนมหรือสูตร</span><input data-f="${d}.${j}" data-k="${k}f" autocomplete="off" value="${E(i.f)}" placeholder="พิมพ์ชื่อ เช่น nan, s26, pan, นมแม่, bd"></label><div class="hits" data-h="${d}.${j}" hidden></div>
+<div class="b">${chip(k+'c',['20','22','24','27','30'])}</div><div class="g g2">${num(k+'c','ความเข้มข้น','kcal/oz')}</div>
+<div class="b">${chip(k+'ml',['เป็นมื้อ','หยดต่อเนื่อง'])}</div><div class="g g2">${num(k+'v','ปริมาณ',i.m==='c'?'mL/ชม.':'mL/มื้อ')}${num(k+'n','จำนวน',i.m==='c'?'ชม.':'มื้อ')}</div>${grp('ทาง',chip(k+'r',['ปาก','OG/NG','NJ','Gastrostomy','Jejunostomy']))}${i.r&&i.r!=='ปาก'&&i.m!=='c'?`<div class="g g2">${num(k+'dh','TF drip in','ชม./มื้อ','เช่น 1')}</div><p class="hint">ต้องใส่ทุกครั้งที่ให้ทางสาย</p>`:''}`;
+if(i.t==='iv')h=`${grp('Dextrose',chip(k+'d',['0','5','7.5','10','12.5']),'%')}${grp('ส่วนผสมเกลือ',chip(k+'s',['NSS','N/2','N/3','N/4','N/5','RLS']),'ไม่มีให้เว้นไว้')}<div class="g g2">${num(k+'d','Dextrose อื่น','%')}<div>${txt(k+'add','สารที่ผสมเพิ่ม','เช่น KCl 20 mEq/L')}</div></div><div class="g g2">${num(k+'v','Rate','mL/ชม.')}${num(k+'n','ให้นาน','ชม.')}</div>`;
+if(i.t==='pn')h=`<label class="f"><span>ชนิด PN</span><select data-k="${k}p" data-re autocomplete="off"><option value="">เลือก</option>${['ผสมเองตามใบสั่ง',...D.pre.map(p=>p[0])].map(p=>`<option${i.p===p?' selected':''}>${p}</option>`).join('')}</select></label><div class="g g2">${num(k+'v','ปริมาตรที่ได้','mL')}${num(k+'n','ให้นาน','ชม.')}</div>${i.p==='ผสมเองตามใบสั่ง'?`<div class="g g2">${num(k+'d','Dextrose ในถุง','%')}${num(k+'a','Amino acid',E(i.u))}</div><div class="b">${chip(k+'u',['g/kg/วัน','g/วัน','%'])}</div><p class="hint">ลอกจากใบสั่ง PN ปริมาตรไม่รวม lipid</p>`:''}${grp('ทางสาย',chip(k+'x',['Peripheral','Central']))}`;
+if(i.t==='lip')h=`<div class="g g2">${num(k+'v','Lipid 20%','mL')}${num(k+'n','ให้นาน','ชม.')}</div>`;
+if(i.t==='food')h=`${grp('ชนิด',chip(k+'k',['อาหารธรรมดา','อาหารอ่อน','โจ๊ก','อาหารปั่น / บด','อาหารเหลว','อาหารจากบ้าน']))}${[['b','มื้อเช้า'],['l','มื้อกลางวัน'],['e','มื้อเย็น']].map(m=>grp(m[1],chip(k+m[0],['ไม่กิน','1/4','1/2','3/4','หมด']))).join('')}<div class="b">${txt(k+'o','ของว่างหรือรายละเอียด','เช่น ขนมปัง 1 แผ่น กล้วย 1 ลูก')}</div>`;
+if(i.t==='bf')h=`<div class="g g2">${num(k+'n','จำนวน','ครั้ง')}<div>${txt(k+'o','นานเท่าไร','เช่น ข้างละ 10 นาที')}</div></div>`;
+if(i.t==='wat')h=`<div class="g g2"><div>${txt(k+'o','ชนิด','น้ำ, ORS')}</div>${num(k+'v','ปริมาณ','mL')}</div>`;
+return `<div class="item"><div><span>${IT[i.t]}</span><button type="button" class="x" data-del="${d}.${j}">ลบ</button></div>${h}</div>`}).join('')+`<div class="add">${Object.keys(IT).filter(t=>!npo||['iv','pn','lip'].includes(t)).map(t=>`<button type="button" class="btn" data-add="${d}.${t}">+ ${IT[t]}</button>`).join('')}</div><p class="warn" data-ib="${d}" hidden></p>`}
+const HINT={};
+function draw(id){$('b-'+id).innerHTML=V[id]()}
+$('form').innerHTML=SEC.map((s,i)=>`<section class="sec" id="s-${s[0]}"><header><i>${i+1}</i><div><h2>${s[1]}</h2>${s[2]?`<small>${s[2]}</small>`:''}</div></header><div id="b-${s[0]}"></div></section>`).join('')+`<footer><p>WHO Child Growth Standards 2006 (0-5 ปี), WHO Growth Reference 2007 (HFA 5-19 ปี) และกราฟน้ำหนักตามส่วนสูงเด็กไทย กรมอนามัย พ.ศ. 2542 (WFH ตั้งแต่ 5 ปี อ่านค่าจากกราฟ) ระดับ wasting และ stunting จาก % ใช้ Waterlow ส่วน z-score ใช้เกณฑ์ WHO</p><p>ค่าพลังงานและ protein ของนมมาจากตารางปี 2562 สูตรปัจจุบันอาจต่างไป หน้านี้ช่วยเรียบเรียงข้อความ ไม่ใช่เวชระเบียน ไม่เก็บและไม่ส่งข้อมูล ปิดหน้าแล้วข้อมูลหาย</p></footer>`;
+
+function missing(){const M=[],a=(c,t,s,k)=>{if(c)M.push([t,s,k])},w=n(S.w),h=n(S.h);
+  a(!S.r||S.r==='ot'&&!S.a.ot0,'เรื่องที่ปรึกษา','reason',S.r?'a.ot0':'');a(isNaN(age(S)),'อายุ','pt','y');a(!S.sex,'เพศ','pt');
+  a(!(w>0),'น้ำหนัก','gr','w');a(!(h>0),'ส่วนสูง','gr','h');
+  const y=day(S.I[0],w);a(!y.lines.length&&S.npo[0]!=='NPO'||y.bad>0,y.bad?'อาหารเมื่อวาน (กรอกไม่ครบ)':'อาหารเมื่อวาน','y');
+  if(S.tm==='เปลี่ยนจากเมื่อวาน'&&day(S.I[1],w).bad)M.push(['อาหารวันนี้ (กรอกไม่ครบ)','t']);
+  {const u=SIGN.filter((_,i)=>!S.sn[i]);a(u.length,u.length<3?`ตรวจร่างกาย (${u.join(', ')})`:`ตรวจร่างกาย (อีก ${u.length} อาการ)`,'pe','@sign')}
+  if(NEEDLAB.includes(S.r))a(!S.ls||S.ls==='มีผล'&&KEY.some(k=>isNaN(n(S.lab[k]))),'Lab (K, PO4, Mg, glucose)','lab');
+  a(S.q.trim().length<6,'คำถามถึง fellow','q','q');return M}
+const wt=v=>/wasting|stunting/.test(v.t)?`Waterlow: ${v.t}${v.s?`, ${v.s}`:''}`:v.t;
+const sg=z=>(z>0?'+':'')+fx(z,1);
+const ageT=()=>{const y=n(S.y)||0,m=n(S.m)||0,d=n(S.d)||0;return [y?`${y} ปี`:'',m?`${m} เดือน`:'',d&&!y?`${d} วัน`:''].filter(Boolean).join(' ')||(isNaN(age(S))?'ไม่ระบุอายุ':'แรกเกิด')};
+function report(){const g=growth(S),w=g.w??n(S.w),F=flags(S,g),r=RS.find(x=>x[0]===S.r),B=[],L=(t,a)=>B.push([t,a.filter(Boolean)]),lst=(k)=>[].concat(get(k)||[]).map(v=>v==='อื่นๆ'&&get(k+'x')?get(k+'x'):v).join(', ');
+  const rt=r?(r[0]==='ot'?S.a.ot0||'อื่นๆ':r[1]):'ยังไม่ได้เลือก';
+  const wf=g.wfh?`WFH ${fx(g.wfh.p,1)}%${g.wfh.z!==undefined?` (z ${sg(g.wfh.z)})`:''}`:'',hf=g.hfa?`HFA ${fx(g.hfa.p,1)}% (z ${sg(g.hfa.z)})`:'';
+  L('สรุป',[`เด็ก${S.sex||'(ไม่ระบุเพศ)'} อายุ ${ageT()}${S.ud?`, ${S.ud}`:''}${w>0?`, BW ${w} kg`:''}${wf?', '+wf:''}${hf?', '+hf:''}`,`ปรึกษาเรื่อง: ${rt}`,`คำถาม: ${S.q.trim()||'ยังไม่ได้ระบุ'}`,F.length?`ควรดูก่อน: ${F.join(', ')}`:'']);
+  if(r&&r[0]!=='ot'){const a=r[3].map((q,i)=>{const k=`a.${r[0]}${i}`,v=lst(k);return v?`${q[1]}: ${v}${q[0]==='n'?' '+q[2]:''}`:''}).filter(Boolean);if(a.length)L('รายละเอียดเรื่องที่ปรึกษา',a)}
+  const hd=hday(S.adm);
+  L('ประวัติ',[S.adm?`Admit: ${S.adm.split('-').reverse().join('/')}${hd>0?` (hospital day ${hd})`:''}`:'',g.cor!==undefined?`GA ${S.ga} สัปดาห์${g.cor>=0?`, corrected age ${fx(g.cor,1)} เดือน`:''}`:S.pre==='ใช่'?`คลอดก่อนกำหนด${S.ga?` GA ${S.ga} สัปดาห์`:''}`:'',`โรคประจำตัว: ${S.ud||'ไม่ได้ระบุ'}`,S.meds?`ยา: ${S.meds}`:'',`แพ้ยา: ${S.da==='แพ้'?S.dat||'แพ้ (ไม่ระบุชื่อ)':S.da||'ไม่ได้ระบุ'}`,`แพ้อาหาร: ${S.fa==='แพ้หรือสงสัย'?S.fat||'แพ้หรือสงสัย (ไม่ระบุชื่อ)':S.fa||'ไม่ได้ระบุ'}`]);
+  L('Growth',[`BW ${S.w||'-'} kg, ${g.A<24?'length':'height'} ${S.h||'-'} cm${g.bmi?`, BMI ${fx(g.bmi,1)} kg/m2`:''}`,g.wfh?`${wf} ${wt(g.wfh)} [${g.wfh.r}]`:'',g.hfa?`${hf} ${wt(g.hfa)}`:'',g.wfa?`WFA ${fx(g.wfa.p,1)}% (z ${sg(g.wfa.z)})`:'',g.dw?`น้ำหนักเปลี่ยน ${sg(g.dw.p)}% จาก ${g.dw.w0} kg ใน ${fx(g.dw.d)} วัน (${g.dw.g>0?'+':''}${fx(g.dw.g)} g/วัน)`:'',S.ed==='มี'?'มีบวมหรือ ascites: น้ำหนักและ WFH อาจสูงเกินจริง':S.ed?'ไม่บวม':'',...g.notes]);
+  const I=(d,unit)=>{const x=day(S.I[d],w);return [S.npo[d]==='NPO'?'- NPO':'',...x.lines,x.sum?`${unit}: ${x.sum}`:'',...(x.note||[]).map(t=>`* ${t}`)]};
+  const y=I(0,'รวมต่อวัน').filter(Boolean);L('Intake เมื่อวาน (24 ชม.)',y.length?y:['ไม่ได้ระบุ']);
+  if(S.tm==='เหมือนเมื่อวาน')L('Intake วันนี้',['เหมือนเมื่อวาน']);else if(S.tm){const t=I(1,S.tk==='ได้จริงถึงตอนนี้'?'รวมถึงตอนนี้':'รวมต่อวัน').filter(Boolean);L(`Intake วันนี้${S.tk?` (${S.tk}${S.tk==='ได้จริงถึงตอนนี้'&&S.tt?` ${S.tt} น.`:''})`:''}`,t.length?t:['ไม่ได้ระบุ'])}
+  else L('Intake วันนี้',['ไม่ได้ระบุ']);
+  const pe=[...PE,...PX],pr=[];for(const p of pe)if(S.pe[p[0]]==='ผิดปกติ')pr.push(`- ${p[1]}: ${[...(S.pa[p[0]]||[]),p[0]==='edema'&&S.a.pit?`pitting ${S.a.pit}`:'',S.po[p[0]]].filter(Boolean).join(', ')||'ผิดปกติ (ไม่ได้ระบุรายละเอียด)'}`);
+  const by=v=>pe.filter(p=>S.pe[p[0]]===v).map(p=>p[1]).join(', '),un=PE.filter(p=>!S.pe[p[0]]).map(p=>p[1]).join(', ');
+  const sy=v=>SIGN.filter((_,i)=>S.sn[i]===v).join(', '),su=SIGN.filter((_,i)=>!S.sn[i]).join(', ');
+  L('PE',[sy('Y')?`- Y: ${sy('Y')}`:'',sy('N')?`- N: ${sy('N')}`:'',su?`- ยังไม่ได้กรอก: ${su}`:'',...pr,by('ปกติ')?`- ปกติ: ${by('ปกติ')}`:'',by('ไม่ได้ตรวจ')?`- ไม่ได้ตรวจ: ${by('ไม่ได้ตรวจ')}`:'',un?`- ไม่ได้ระบุ: ${un}`:'']);
+  const lv=LAB.filter(l=>String(S.lab[l[0]]||'').trim()).map(l=>`${l[0]} ${S.lab[l[0]]}`);
+  L(`Lab${S.ls==='มีผล'&&S.ld?` (${S.ld.split('-').reverse().join('/')})`:''}`,[S.ls==='มีผล'?lv.join(', ')||'ยังไม่ได้ใส่ค่า':S.ls||'ไม่ได้ระบุ',S.ls==='มีผล'&&S.labo.trim()?`อื่นๆ: ${S.labo.trim()}`:'',S.ls==='มีผล'&&lv.length?'หน่วย: electrolyte mmol/L; Ca, PO4, Mg, glucose, BUN, Cr, bilirubin, TG mg/dL; albumin g/L; Hb g/dL':'']);
+  L('การประเมินของผู้ส่งปรึกษา',[`ปัญหาหลัก: ${S.as.join(', ')||'ไม่ได้ระบุ'}`,S.done?`ทำไปแล้ว: ${S.done}`:'']);
+  return {B,g}}
+const block=b=>`[${b[0]}]\n${b[1].join('\n')}`;
+let R;
+const ID=/\d{6,}|(^|[\s:])(HN|AN)\b|(^|\s)(ด\.ช\.|ด\.ญ\.|เด็กชาย|เด็กหญิง|นาย|นางสาว|น\.ส\.|นาง)\s?[ก-๙]/i;
+function calc(){
+  R=report();const M=missing(),g=R.g;
+  document.querySelectorAll('[data-num]').forEach(e=>e.classList.toggle('bad',e.value.trim()!==''&&isNaN(n(e.value))));
+  document.querySelectorAll('[data-w]').forEach(e=>{const on=ID.test(get(e.dataset.w)||'');e.hidden=!on;if(on)e.textContent='อาจมีชื่อ, HN หรือเลขประจำตัว กรุณาลบออก'});
+  const c=(t,v,s)=>v?`<div><span>${t}</span><b>${fx(v.p,1)}%</b>${v.z!==undefined?`<span>z ${sg(v.z)}${v.s?` (${v.s})`:''}</span>`:''}${v.t?`<span>${v.t}</span>`:''}</div>`:'';
+  const G=c('WFH',g.wfh)+c('HFA',g.hfa)+c('WFA',g.wfa),N=[g.odd?'<span class="warn">ค่าห่างจากปกติมาก ตรวจน้ำหนัก ส่วนสูง อายุ และหน่วยอีกครั้ง</span>':'',S.ed==='มี'?'มีบวม ค่า WFH อาจสูงเกินจริง':'',...g.notes].filter(Boolean);
+  $('grow').innerHTML=G||N.length?`<div class="grow">${G}${N.map(x=>`<p>${x}</p>`).join('')}</div>`:(g.w>0&&g.h>0?'<p class="hint">ใส่อายุและเพศในข้อ 2 แล้วค่า WFH, HFA จะขึ้นตรงนี้</p>':'');
+  [0,1].forEach(d=>{const e=document.querySelector(`[data-ib="${d}"]`);if(e){const b=day(S.I[d],g.w).bad;e.hidden=!b;e.textContent=`ยังกรอกไม่ครบ ${b} รายการ`}});
+  const full=!M.length;
+  $('stat').textContent=full?'ครบแล้ว ตรวจทานก่อนคัดลอก':`เหลือ ${M.length} ข้อ: ${M.map(m=>m[0]).join(', ')}`;
+  $('next').textContent=full?'คัดลอกทั้งหมด':'ไปข้อที่ขาด';
+  $('s-out').innerHTML=`<h2>ตรวจทานและคัดลอก</h2>${full?'':`<p class="hint">ยังขาดข้อมูลที่จำเป็น แตะเพื่อไปกรอก</p><ul class="miss">${M.map((m,i)=>`<li><button type="button" data-go="${i}">${m[0]}</button></li>`).join('')}</ul>`}
+  <div class="acts"><button type="button" class="btn go" data-all ${full?'':'disabled'}>คัดลอกทั้งหมด</button>${full?'':'<button type="button" class="btn" data-part>เคสด่วน คัดลอกเท่าที่มี</button>'}<button type="button" class="btn" data-clr>ล้างข้อมูล เริ่มเคสใหม่</button></div><p class="hint" id="msg" style="margin-bottom:12px" role="status"></p>
+  ${R.B.map((b,i)=>`<div class="ob"><div><h3>${E(b[0])}</h3><button type="button" data-cp="${i}" aria-label="คัดลอก ${E(b[0])}">คัดลอก</button></div><pre>${E(b[1].join('\n'))}</pre></div>`).join('')}`;
+}
+let msgT;
+async function copy(t,ok){let d=false;try{await navigator.clipboard.writeText(t);d=true}catch{const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();try{d=document.execCommand('copy')}catch{}a.remove()}
+  const m=d?ok:'คัดลอกไม่ได้ ให้กดค้างที่ข้อความแล้วเลือกคัดลอกเอง';$('msg').textContent=m;$('stat').textContent=m;clearTimeout(msgT);msgT=setTimeout(calc,4000)}
+const all=()=>copy(R.B.map(block).join('\n\n'),'คัดลอกแล้ว นำไปวางในแบบฟอร์มของโรงพยาบาล และตรวจว่าถูกคนไข้');
+function go(m){const s=$('s-'+m[1]);s.scrollIntoView();const u=SIGN.findIndex((_,i)=>!S.sn[i]),e=m[2]==='@sign'?s.querySelector(`[data-one="sn.${u}"]`):m[2]&&s.querySelector(`[data-k="${m[2]}"]`);if(m[2]==='@sign')e.scrollIntoView({block:'center'});(e||s.querySelector('button,input'))?.focus({preventScroll:true})}
+function hits(e){const [d,j]=e.dataset.f.split('.'),q=e.value.trim().toLowerCase().replace(/[\s-]/g,''),H=document.querySelector(`[data-h="${d}.${j}"]`);
+  const a=D.f.filter(f=>q?(f[1]+f[0]).toLowerCase().replace(/[\s-]/g,'').includes(q):['นมแม่','นมแม่ + HMF','Nan LF','S-26 LF','Pan-Enteral','Blendera MF','Hi-Q Pepti Gastro','BD เด็ก 1:1'].includes(f[1])).sort((x,y)=>(y[1].toLowerCase().replace(/[\s-]/g,'').startsWith(q)-x[1].toLowerCase().replace(/[\s-]/g,'').startsWith(q))).slice(0,8);
+  H.innerHTML=a.map(f=>`<button type="button" data-pf="${d}.${j}" data-v="${E(f[1])}"><span>${E(f[1])}</span><small>${E(f[0])}</small></button>`).join('')||`<p class="hint" style="margin:0;padding:10px 12px">ไม่มีในรายการ ใช้ชื่อที่พิมพ์ได้ แต่ระบบจะไม่คิด protein ให้</p>`;H.hidden=false}
+const secOf=e=>e.closest('.sec')?.id.slice(2);
+document.addEventListener('input',e=>{const k=e.target.dataset?.k;if(!k)return;set(k,e.target.value);if(e.target.dataset.f)hits(e.target);
+  if(/^I\.\d+\.\d+\.[cd]$/.test(k))document.querySelectorAll(`[data-one="${k}"]`).forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===e.target.value));
+  if(e.target.dataset.re!==undefined)draw(secOf(e.target));calc()});
+document.addEventListener('focusin',e=>{if(e.target.dataset?.f){hits(e.target);e.target.scrollIntoView({block:'start'})}else if(!e.target.dataset?.pf)document.querySelectorAll('[data-h]').forEach(h=>h.hidden=true)});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,s=secOf(b);let sel='';
+  if(d.one!==undefined){if(/\.ml$/.test(d.one)){const k=d.one.slice(0,-2);set(k+'m',d.v==='หยดต่อเนื่อง'?'c':'');set(d.one,d.v)}else{const keep=d.one==='r'||/\.u$/.test(d.one);set(d.one,get(d.one)===d.v&&!keep?'':d.v)}
+    if(d.one==='ed'&&S.ed==='ไม่มี'&&!S.pe.edema){S.pe.edema='ปกติ';draw('pe')}
+    if(d.one==='pe.edema'&&S.pe.edema==='ผิดปกติ'&&S.ed!=='มี'){S.ed='มี';draw('gr')}
+    if(d.one.startsWith('npo.')&&get(d.one)==='NPO'){const x=+d.one[4];S.I[x]=S.I[x].filter(i=>['iv','pn','lip'].includes(i.t))}
+    if(d.one==='tm'&&S.tm==='เปลี่ยนจากเมื่อวาน'&&!S.I[1].length){S.I[1]=JSON.parse(JSON.stringify(S.I[0]));S.npo[1]=S.npo[0]}
+    draw(s);if(d.one==='r'){draw('q');draw('lab')}sel=`[data-one="${d.one}"][data-v="${CSS.escape(d.v)}"]`}
+  else if(d.many!==undefined){const a=get(d.many)||[];set(d.many,a.includes(d.v)?a.filter(x=>x!==d.v):[...a,d.v]);draw(s);sel=`[data-many="${d.many}"][data-v="${CSS.escape(d.v)}"]`}
+  else if(d.parse!==undefined){const o=parseLab(S.lp),k=Object.keys(o);for(const x of k)S.lab[x]=o[x];S.lpm=k.length?`แยกได้ ${k.length} ค่า: ${k.map(x=>x+' '+o[x]).join(', ')} ตรวจกับใบผลอีกครั้ง`:'ไม่พบค่าที่รู้จัก ให้กรอกเองในช่องข้างล่าง';draw('lab');sel='[data-parse]'}
+  else if(d.px!==undefined){S.px=true;draw('pe');sel='[data-one="pe.eye"]'}
+  else if(d.add){const [x,t]=d.add.split('.');S.I[x].push({t,f:'',c:'',v:'',n:t==='iv'||t==='pn'||t==='lip'?'24':'',m:'',ml:'เป็นมื้อ',u:'g/kg/วัน'});draw(s);calc();const it=$('b-'+s).querySelectorAll('.item');it[it.length-1].querySelector('input,select,.chips button')?.focus();return}
+  else if(d.del){const [x,j]=d.del.split('.');S.I[x].splice(j,1);draw(s);sel='[data-add]'}
+  else if(d.pf){const [x,j]=d.pf.split('.'),f=D.f.find(y=>y[1]===d.v),i=S.I[x][j];i.f=f[1];i.c=f[2]?String(f[2]):'';draw(s);calc();$('b-'+s).querySelector(`[data-k="I.${x}.${j}.v"]`)?.focus();return}
+  else if(d.go)return go(missing()[d.go]);
+  else if(d.all!==undefined)return all();
+  else if(d.part!==undefined)return copy(`[ข้อมูลยังไม่ครบ: ${missing().map(m=>m[0]).join(', ')}]\n\n`+R.B.map(block).join('\n\n'),'คัดลอกแล้ว ในข้อความมีหมายเหตุว่าข้อมูลใดยังขาด และอย่าลืมโทรหา fellow');
+  else if(d.cp)return copy(block(R.B[d.cp]),`คัดลอก ${R.B[d.cp][0]} แล้ว`);
+  else if(d.clr!==undefined){if(confirm('ล้างข้อมูลทั้งหมดเพื่อเริ่มเคสใหม่?')){reset();scrollTo(0,0)}return}
+  else if(b.id==='next'){const M=missing();return M.length?go(M[0]):all()}
+  else if(b.id==='stay'){touch();return}else return;
+  calc();if(sel)$('b-'+s)?.querySelector(sel)?.focus({preventScroll:true})});
+function reset(){S=init();SEC.forEach(s=>draw(s[0]));calc()}
+/* clear after 15 idle minutes, including time spent in the background */
+let last=Date.now();function touch(){last=Date.now();$('idle').hidden=true}
+['input','click','keydown','scroll','touchstart'].forEach(t=>document.addEventListener(t,()=>{if($('idle').hidden)touch()},{passive:true}));
+function idle(){const m=(Date.now()-last)/60000;if(m>=15){reset();touch()}else if(m>=14&&$('idle').hidden)$('idle').hidden=false}
+setInterval(idle,5000);document.addEventListener('visibilitychange',idle);addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
+reset();
+</script></body></html>
